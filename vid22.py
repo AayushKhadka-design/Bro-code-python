@@ -26,3 +26,6 @@ for price in prices:
 
 print()
 print(f"The total price of the items is {total}")
+
+
+# Print("commpleted")
