@@ -1,2 +1,2 @@
-ollection:
-        print(x,end =" ")
+or cart in carts:
+    print(cart)
